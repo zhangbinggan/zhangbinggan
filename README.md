@@ -64,11 +64,7 @@
 
 | 项目 | 一句话 | 技术 |
 | :--- | :--- | :--- |
-| **Campus Service Platform** <br><sub>`private`</sub> | 校园服务聚合：RAG 问答、Agent 工具调用、私聊与点赞 | `Vue 3` `TypeScript` `RAG` |
-| **Library Seat Scheduler** <br><sub>`private`</sub> | 图书馆座位预约、调度与运行监控 | `Go` `MySQL` `Linux` |
-| **Ops Monitor Stack** <br><sub>`private`</sub> | Web 控制台与站点可用性检测的一键部署、cron 保活 | `Python` `Cron` `systemd` |
-| **Course Selector** <br><sub>`private`</sub> | 课程监控与选课辅助，减少重复刷新 | `Python` |
-| **Campus Login Automation** <br><sub>`private`</sub> | 校园登录流程自动化与状态维护 | `Python` |
+| **Campus Service Platform** <br><sub>`private`</sub> | 校园服务聚合平台：RAG 问答、Agent 工具调用、私聊与点赞 | `Vue 3` `TypeScript` `RAG` |
 
 <sub>部分项目为私有仓库，未公开源码；可在 GitHub 上交流思路。</sub>
 
@@ -86,5 +82,3 @@
 <div align="center">
   <img src="assets/footer.svg" alt="先跑通，再优雅" width="100%" />
 </div>
-
-<!-- profile: public -->
